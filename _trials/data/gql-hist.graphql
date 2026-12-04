@@ -1,0 +1,21 @@
+query($org:String!) {
+  rateLimit { cost remaining }
+  organization(login:$org) {
+    repositories(first:100, orderBy:{field:PUSHED_AT, direction:DESC}) {
+      nodes {
+        name
+        isArchived
+        defaultBranchRef {
+          target {
+            ... on Commit {
+              history(first:100, since:"2026-06-24T00:00:00Z") {
+                totalCount
+                nodes { committedDate messageHeadline author { user { login } name } }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

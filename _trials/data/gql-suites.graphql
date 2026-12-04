@@ -1,0 +1,20 @@
+query($owner:String!) {
+  rateLimit { cost remaining }
+  organization(login:$owner) {
+    repositories(first:100, orderBy:{field:PUSHED_AT, direction:DESC}) {
+      nodes {
+        name
+        isArchived
+        defaultBranchRef { target { ... on Commit {
+          checkSuites(last:5) { nodes {
+            conclusion status createdAt
+            workflowRun { workflow { name } event }
+            checkRuns(first:20, filterBy:{conclusions:[FAILURE,TIMED_OUT,STARTUP_FAILURE]}) {
+              totalCount nodes { name conclusion }
+            }
+          } }
+        } } }
+      }
+    }
+  }
+}

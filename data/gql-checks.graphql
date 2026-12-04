@@ -1,0 +1,24 @@
+query($owner:String!) {
+  rateLimit { cost remaining }
+  organization(login:$owner) {
+    repositories(first:100, orderBy:{field:PUSHED_AT, direction:DESC}) {
+      nodes {
+        name
+        isArchived
+        defaultBranchRef { target { ... on Commit {
+          committedDate
+          statusCheckRollup {
+            state
+            contexts(first:40) {
+              totalCount
+              nodes {
+                ... on CheckRun { name conclusion status startedAt }
+                ... on StatusContext { context state createdAt }
+              }
+            }
+          }
+        } } }
+      }
+    }
+  }
+}

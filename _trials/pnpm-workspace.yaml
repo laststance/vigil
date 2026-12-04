@@ -1,0 +1,6 @@
+# Refuse releases younger than 24h (supply-chain guard, same as laststance/switch-time).
+minimumReleaseAge: 1440
+
+# pnpm 12 blocks install scripts by default; allow only what we have vetted.
+allowBuilds:
+  esbuild: true

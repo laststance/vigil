@@ -1,0 +1,105 @@
+@import 'tailwindcss';
+@source './';
+@source '../app';
+@source '../pattern-1-triage-lanes';
+@source '../pattern-2-decay-timeline';
+@source '../pattern-5-morning-delta';
+
+/*
+ * Colour tokens are named by ROLE, never by hue — copied from Primer's
+ * `--fgColor-success/danger/attention` and OpenStatus's `bg-status-*`. GitHub measurably
+ * exploits this: its colourblind theme remaps success/danger to blue/orange by editing one
+ * file, touching no component. `[data-palette='colorblind']` below does the same thing.
+ *
+ * `--status-unknown` is deliberately a desaturated neutral rather than a fourth hue.
+ * Eight of the 57 repos have no CI at all; "I don't know" has to be visually distinct from
+ * "fine" without competing with "broken".
+ */
+@theme {
+  --color-canvas: #0b0b0d;
+  --color-surface: #121213;
+  --color-surface-raised: #171719;
+  --color-line: #212224;
+  --color-line-strong: #2c2d30;
+
+  /* Linear's four-step text ladder — hierarchy comes from luminance and nothing else. */
+  --color-fg-1: #f2f2f3;
+  --color-fg-2: #a9abb0;
+  --color-fg-3: #6b6f76;
+  --color-fg-4: #4a4d53;
+
+  --color-status-pass: #3fb950;
+  --color-status-fail: #f85149;
+  --color-status-stuck: #d29922;
+  --color-status-unknown: #4a4d53;
+  --color-status-waiting: #a371f7;
+  --color-status-bot: #58a6ff;
+
+  /* `-soft` variants are Datadog's trick: one role drives both a solid dot and a tint. */
+  --color-status-pass-soft: #0d2714;
+  --color-status-fail-soft: #2f0a0f;
+  --color-status-stuck-soft: #332408;
+  --color-status-waiting-soft: #1f142f;
+
+  --font-sans: 'Inter Variable', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'Berkeley Mono', 'SFMono-Regular', ui-monospace, Menlo, monospace;
+
+  /* Linear's measured scale. `regular` is .9375rem = 15px, not 16. */
+  --text-micro: 0.6875rem;
+  --text-mini: 0.75rem;
+  --text-small: 0.8125rem;
+  --text-regular: 0.9375rem;
+
+  --radius-control: 4px;
+}
+
+/* GitHub ships this as a whole theme file; one attribute is enough at this size.
+ *
+ * `bot` has to move too, and that is not optional. The default palette already spends blue
+ * on `bot`, so remapping `pass` to the standard blue/orange colourblind pair would make
+ * `pass` and `bot` byte-identical (#58a6ff both) — collapsing exactly the distinction this
+ * product exists to draw: real work versus a dependency bump that only looks like it.
+ * Caught by rendering the colourblind screenshot, not by reading the tokens.
+ */
+[data-palette='colorblind'] {
+  --color-status-pass: #58a6ff;
+  --color-status-fail: #f0883e;
+  --color-status-stuck: #d29922;
+  --color-status-bot: #56d4dd;
+  --color-status-pass-soft: #0c1d31;
+  --color-status-fail-soft: #2e1a0a;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-canvas);
+  color: var(--color-fg-1);
+  font-family: var(--font-sans);
+  font-size: var(--text-regular);
+  -webkit-font-smoothing: antialiased;
+}
+
+/*
+ * Linear applies this at the PANEL level rather than per number, which is why their digits
+ * always align — nobody can forget to add a class. Same reasoning here: every trial renders
+ * inside `.radar-pane`, so day counts, issue counts and percentages line up by construction.
+ */
+.radar-pane {
+  font-variant-numeric: lining-nums tabular-nums slashed-zero;
+}
+
+/* All five reference products honour this; Linear at the highest density measured. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

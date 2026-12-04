@@ -1,0 +1,25 @@
+# ~/.gitignore_global excludes any directory named `_trials` everywhere on this machine (it is
+# scratch output in most projects) — but here it is the preserved three-pattern comparison
+# archive this app was promoted out of, and the brief for this repo requires its docs and
+# source to be committed. Un-ignore it locally rather than editing the global file, same fix
+# as AGENTS.md gets in other repos: a global rule can only be overridden per-repo, not removed
+# from here.
+!_trials
+
+# Privacy boundary, not build hygiene.
+#
+# The org has private repos. The raw GitHub payloads and the two "full"
+# enriched fixtures embed every repo, private ones included — the redacted `*.public.json`
+# fixture (produced by `node data/enrich.mjs --public-only`; see vite.config.ts's alias swap)
+# is the one enriched fixture that is safe to publish, and it is deliberately NOT listed below.
+# Patterns are bare (no leading slash) so they match at any depth: `_trials/data/` carries its
+# own copy of the same raw payloads and full fixture from the pattern comparison, and a rule
+# scoped only to the top-level `data/` would silently leave that copy exposed.
+node_modules
+dist
+*.local
+
+repos.enriched.json
+repos.enriched.prev.json
+_raw-*.json
+.vercel

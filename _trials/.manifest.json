@@ -1,0 +1,47 @@
+{
+  "session_id": "pi_2026-09-24",
+  "feature": "Laststance activity radar — org-wide neglect / triage dashboard for 57 repos",
+  "skill": "product-inspiration",
+  "started_at": "2026-09-24T03:44:00Z",
+  "patterns_presented": 5,
+  "patterns_to_implement": [
+    "pattern-1-triage-lanes",
+    "pattern-2-decay-timeline",
+    "pattern-5-morning-delta"
+  ],
+  "status": "finalizing",
+  "selected_pattern": "hybrid",
+  "selection": {
+    "base": "pattern-1-triage-lanes",
+    "folded_in": "pattern-2-decay-timeline (13-week decay band, incl. bot/sweep state)",
+    "rationale": "Pattern 1 is the only view that answers the actual question for all 57 repos on one screen, in words. Its one real weakness is having no history; Pattern 2's best idea is a compact history that fits in a row."
+  },
+  "archived_patterns": ["pattern-2-decay-timeline", "pattern-5-morning-delta"],
+  "data": {
+    "fixture": "data/repos.enriched.json",
+    "baseline": "data/repos.enriched.prev.json",
+    "repos": 57,
+    "needs_attention": 23,
+    "quiet": 34,
+    "graphql_cost_points": 4,
+    "full_refresh_seconds": 11
+  },
+  "verification": {
+    "tsc": "exit 0",
+    "console_errors": 0,
+    "rows_rendered": {
+      "pattern-1-triage-lanes": 23,
+      "pattern-2-decay-timeline": 20,
+      "pattern-5-morning-delta": 17
+    }
+  },
+  "defects_found_by_rendering": [
+    "colourblind palette remapped pass to #58a6ff, byte-identical to bot — collapsed the core real-work-vs-bot distinction; bot moved to #56d4dd",
+    "RepoName's truncate is inert on its inline <a>; long names overran the next column in patterns 1 and 2",
+    "no pattern emitted data-radar-row, so the capture harness could not prove a render happened"
+  ],
+  "research_corrections": [
+    "§2.4 attention union was estimated at ~13 of 57 by hand; measured value is 23 of 57 (34 quiet)",
+    "§1 'staleness is bimodal, exactly one repo in between' is a pushedAt artifact; on real commits the middle band holds 17 repos and the largest gap sits at 29→54 days"
+  ]
+}

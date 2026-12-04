@@ -1,0 +1,21 @@
+query($q:String!, $cursor:String) {
+  rateLimit { cost remaining }
+  search(query:$q, type:ISSUE, first:100, after:$cursor) {
+    issueCount
+    pageInfo { hasNextPage endCursor }
+    nodes {
+      ... on Issue {
+        number title url createdAt
+        author { login }
+        repository { name }
+        comments(first:10) { totalCount nodes { author { login } createdAt } }
+      }
+      ... on PullRequest {
+        number title url createdAt isDraft
+        author { login }
+        repository { name }
+        comments(first:10) { totalCount nodes { author { login } createdAt } }
+      }
+    }
+  }
+}

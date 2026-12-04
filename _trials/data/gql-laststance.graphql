@@ -1,0 +1,37 @@
+query($org:String!, $cursor:String) {
+  rateLimit { cost remaining }
+  organization(login:$org) {
+    repositories(first:100, after:$cursor, orderBy:{field:PUSHED_AT, direction:DESC}) {
+      pageInfo { hasNextPage endCursor }
+      nodes {
+        name
+        description
+        url
+        isArchived
+        isPrivate
+        isFork
+        stargazerCount
+        forkCount
+        pushedAt
+        createdAt
+        primaryLanguage { name color }
+        repositoryTopics(first:6){ nodes { topic { name } } }
+        issues(states:OPEN){ totalCount }
+        pullRequests(states:OPEN){ totalCount }
+        latestRelease { tagName publishedAt }
+        defaultBranchRef {
+          name
+          target {
+            ... on Commit {
+              committedDate
+              messageHeadline
+              author { user { login } name }
+              history(first:1, since:"2026-06-24T00:00:00Z") { totalCount }
+              statusCheckRollup { state }
+            }
+          }
+        }
+      }
+    }
+  }
+}

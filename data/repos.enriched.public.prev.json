@@ -1,0 +1,3330 @@
+{
+  "generatedAt": "2026-09-17T06:47:37.198Z",
+  "asOfDaysAgo": 7,
+  "org": "laststance",
+  "self": [
+    "ryota-murakami",
+    "ryotamurakami2fb"
+  ],
+  "weeks": 13,
+  "sweeps": [
+    {
+      "headline": "test: replace it() with test()",
+      "repoCount": 21,
+      "spanSeconds": 92,
+      "at": "2026-09-09T11:17:25.000Z",
+      "repos": [
+        "corelive",
+        "Entrance",
+        "Engage",
+        "geek-infiltration",
+        "gitbox",
+        "lain",
+        "mac-mcp-server",
+        "next-hydration-silencer",
+        "next-play",
+        "react-next-eslint-plugin",
+        "redux-storage-middleware",
+        "skills-desktop",
+        "tailwindcss-canonical-classes-monrepo",
+        "sourceburg",
+        "utils",
+        "go-to-definition-for-jsdoc",
+        "laststance.io",
+        "lcn-registry",
+        "nsx",
+        "react-flow-scrollbar"
+      ]
+    },
+    {
+      "headline": "chore: enable CodeRabbit early access and assertive profile",
+      "repoCount": 8,
+      "spanSeconds": 32,
+      "at": "2026-09-06T02:02:03.000Z",
+      "repos": [
+        "corelive",
+        "geek-infiltration",
+        "laststance.io",
+        "react-next-eslint-plugin",
+        "lain",
+        "gitbox",
+        "morning-stack"
+      ]
+    }
+  ],
+  "repos": [
+    {
+      "name": "nsx",
+      "url": "https://github.com/laststance/nsx",
+      "description": "Selfhost automation post of web page list you read that day.",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [
+        "storybook",
+        "react",
+        "express",
+        "vite",
+        "full-stack",
+        "tailwindcss"
+      ],
+      "stars": 11,
+      "pushedAt": "2026-09-24T03:26:57Z",
+      "pushedDaysAgo": -7,
+      "lastRealCommitAt": "2026-09-16T20:04:09Z",
+      "lastRealCommitDaysAgo": 0,
+      "lastRealCommitHeadline": "fix(ci): stop ESLint worker OOM on lint (#3858)",
+      "freshnessInflationDays": 7,
+      "commits90d": 98,
+      "realCommits90d": 18,
+      "sparkline": [
+        0,
+        7,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        3,
+        3,
+        0,
+        0,
+        1
+      ],
+      "sweptBy": [
+        "test: replace it() with test()"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 1,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "switch-time",
+      "url": "https://github.com/laststance/switch-time",
+      "description": "Switch Time — a clock that always holds exactly one state (家事/仕事/休息/睡眠/食事/娯楽). iOS, Android, macOS menubar, Web.",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 1,
+      "pushedAt": "2026-09-24T03:00:30Z",
+      "pushedDaysAgo": -7,
+      "lastRealCommitAt": "2026-09-17T06:06:12Z",
+      "lastRealCommitDaysAgo": 0,
+      "lastRealCommitHeadline": "Merge pull request #50 from laststance/worktree-agents-md",
+      "freshnessInflationDays": 7,
+      "commits90d": 273,
+      "realCommits90d": 68,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        56
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "happy-dom-extended",
+      "url": "https://github.com/laststance/happy-dom-extended",
+      "description": "A Happy DOM Jest environment with real 2D Canvas, dedicated Workers, and verified Web API compatibility fixes.",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-09-22T21:27:17Z",
+      "pushedDaysAgo": -6,
+      "lastRealCommitAt": "2026-09-17T02:57:47Z",
+      "lastRealCommitDaysAgo": 0,
+      "lastRealCommitHeadline": "Merge pull request #14 from laststance/chore/update-readme",
+      "freshnessInflationDays": 6,
+      "commits90d": 85,
+      "realCommits90d": 60,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        49,
+        11
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 2,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "skills-desktop",
+      "url": "https://github.com/laststance/skills-desktop",
+      "description": "Visualize installed Skills and symlink status across AI agents",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [
+        "electron",
+        "skills",
+        "macos"
+      ],
+      "stars": 40,
+      "pushedAt": "2026-09-22T12:13:22Z",
+      "pushedDaysAgo": -6,
+      "lastRealCommitAt": "2026-09-17T04:25:25Z",
+      "lastRealCommitDaysAgo": 0,
+      "lastRealCommitHeadline": "chore: upgrade dependencies except typescript",
+      "freshnessInflationDays": 6,
+      "commits90d": 363,
+      "realCommits90d": 83,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        75,
+        8
+      ],
+      "sweptBy": [
+        "test: replace it() with test()"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 6,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "v0.31.2",
+        "daysAgo": -6
+      }
+    },
+    {
+      "name": "skills",
+      "url": "https://github.com/laststance/skills",
+      "description": "Agent skills for AI coding assistants",
+      "isPrivate": false,
+      "language": "JavaScript",
+      "topics": [
+        "skills"
+      ],
+      "stars": 1,
+      "pushedAt": "2026-09-21T11:45:35Z",
+      "pushedDaysAgo": -5,
+      "lastRealCommitAt": "2026-09-17T04:48:26Z",
+      "lastRealCommitDaysAgo": 0,
+      "lastRealCommitHeadline": "fix(laststance-publish-skill): pin global scope on add and make delet…",
+      "freshnessInflationDays": 5,
+      "commits90d": 31,
+      "realCommits90d": 25,
+      "sparkline": [
+        1,
+        2,
+        3,
+        1,
+        5,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        6,
+        3
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 1,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "eslint-config-ts-prefixer",
+      "url": "https://github.com/laststance/eslint-config-ts-prefixer",
+      "description": "Ruleset of meaningful Lint rules on runtime and beautiful formatters.",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [
+        "eslint",
+        "prettier",
+        "typescript",
+        "esllint-config"
+      ],
+      "stars": 14,
+      "pushedAt": "2026-09-22T09:56:26Z",
+      "pushedDaysAgo": -6,
+      "lastRealCommitAt": "2026-09-15T14:38:29Z",
+      "lastRealCommitDaysAgo": 1,
+      "lastRealCommitHeadline": "release v5.1.0",
+      "freshnessInflationDays": 7,
+      "commits90d": 228,
+      "realCommits90d": 40,
+      "sparkline": [
+        0,
+        0,
+        0,
+        6,
+        0,
+        5,
+        0,
+        1,
+        0,
+        17,
+        6,
+        3,
+        2
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 3,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "5.1.0",
+        "daysAgo": 1
+      }
+    },
+    {
+      "name": "corelive",
+      "url": "https://github.com/laststance/corelive",
+      "description": "L1 cache for your mind.",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 1,
+      "pushedAt": "2026-09-22T12:33:08Z",
+      "pushedDaysAgo": -6,
+      "lastRealCommitAt": "2026-09-10T15:35:54Z",
+      "lastRealCommitDaysAgo": 6,
+      "lastRealCommitHeadline": "fix: remove completed-task strikethrough setting (#186)",
+      "freshnessInflationDays": 12,
+      "commits90d": 308,
+      "realCommits90d": 91,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        89,
+        2
+      ],
+      "sweptBy": [
+        "test: replace it() with test()",
+        "chore: enable CodeRabbit early access and assertive profile"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 1,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "v0.22.5",
+        "daysAgo": -6
+      }
+    },
+    {
+      "name": "clean-url",
+      "url": "https://github.com/laststance/clean-url",
+      "description": "Chrome extension that removes tracking parameters from URLs. Clean URLs, protect privacy.",
+      "isPrivate": false,
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 7,
+      "pushedAt": "2026-09-18T05:11:52Z",
+      "pushedDaysAgo": -1,
+      "lastRealCommitAt": "2026-09-10T15:22:33Z",
+      "lastRealCommitDaysAgo": 6,
+      "lastRealCommitHeadline": "chore: add Cloud Agent development environment config",
+      "freshnessInflationDays": 7,
+      "commits90d": 6,
+      "realCommits90d": 2,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 6,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "v1.1.1",
+        "daysAgo": 262
+      }
+    },
+    {
+      "name": "react-flow-scrollbar",
+      "url": "https://github.com/laststance/react-flow-scrollbar",
+      "description": "Viewport-synced custom scrollbars + zoom-aware bounded panning (translateExtent) for React Flow / @xyflow/react v12",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 1,
+      "pushedAt": "2026-09-10T12:36:08Z",
+      "pushedDaysAgo": 6,
+      "lastRealCommitAt": "2026-09-10T12:36:08Z",
+      "lastRealCommitDaysAgo": 6,
+      "lastRealCommitHeadline": "chore: remove stale Dependabot references from workflow comments (#47)",
+      "freshnessInflationDays": 0,
+      "commits90d": 18,
+      "realCommits90d": 5,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        2
+      ],
+      "sweptBy": [
+        "test: replace it() with test()"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "react-next-eslint-plugin",
+      "url": "https://github.com/laststance/react-next-eslint-plugin",
+      "description": "React/Next Lint Plugin for Vibe Coding",
+      "isPrivate": false,
+      "language": "JavaScript",
+      "topics": [
+        "eslint-plugin"
+      ],
+      "stars": 0,
+      "pushedAt": "2026-09-09T11:35:44Z",
+      "pushedDaysAgo": 7,
+      "lastRealCommitAt": "2026-09-09T11:35:14Z",
+      "lastRealCommitDaysAgo": 7,
+      "lastRealCommitHeadline": "release v2.4.0",
+      "freshnessInflationDays": 0,
+      "commits90d": 21,
+      "realCommits90d": 18,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      "sweptBy": [
+        "test: replace it() with test()",
+        "chore: enable CodeRabbit early access and assertive profile"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "v2.4.0",
+        "daysAgo": 7
+      }
+    },
+    {
+      "name": "backup",
+      "url": "https://github.com/laststance/backup",
+      "description": "Back up files and directories to an existing private GitHub repository.",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-09-08T20:02:32Z",
+      "pushedDaysAgo": 8,
+      "lastRealCommitAt": "2026-09-08T20:02:30Z",
+      "lastRealCommitDaysAgo": 8,
+      "lastRealCommitHeadline": "Merge pull request #1 from laststance/feat/backup-cli",
+      "freshnessInflationDays": 0,
+      "commits90d": 10,
+      "realCommits90d": 10,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "signage",
+      "url": "https://github.com/laststance/signage",
+      "description": "Dark self screen saver app for cooldown brain",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-09-07T11:41:59Z",
+      "pushedDaysAgo": 9,
+      "lastRealCommitAt": "2026-09-07T11:41:57Z",
+      "lastRealCommitDaysAgo": 9,
+      "lastRealCommitHeadline": "docs: update download links to v1.4.7",
+      "freshnessInflationDays": 0,
+      "commits90d": 8,
+      "realCommits90d": 6,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 1,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "v1.4.7",
+        "daysAgo": 9
+      }
+    },
+    {
+      "name": "laststance.io",
+      "url": "https://github.com/laststance/laststance.io",
+      "description": "Laststance.io Website",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [
+        "app-router",
+        "server-components",
+        "nextjs"
+      ],
+      "stars": 1,
+      "pushedAt": "2026-09-24T03:27:09Z",
+      "pushedDaysAgo": -7,
+      "lastRealCommitAt": "2026-09-07T04:10:05Z",
+      "lastRealCommitDaysAgo": 10,
+      "lastRealCommitHeadline": "fix: replace JSDoc article social preview with editor artwork",
+      "freshnessInflationDays": 17,
+      "commits90d": 126,
+      "realCommits90d": 32,
+      "sparkline": [
+        0,
+        0,
+        0,
+        5,
+        0,
+        17,
+        3,
+        0,
+        0,
+        1,
+        5,
+        1,
+        0
+      ],
+      "sweptBy": [
+        "test: replace it() with test()",
+        "chore: enable CodeRabbit early access and assertive profile"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 1,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "go-to-definition-for-jsdoc",
+      "url": "https://github.com/laststance/go-to-definition-for-jsdoc",
+      "description": null,
+      "isPrivate": false,
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-09-09T11:20:10Z",
+      "pushedDaysAgo": 7,
+      "lastRealCommitAt": "2026-09-07T04:10:05Z",
+      "lastRealCommitDaysAgo": 10,
+      "lastRealCommitHeadline": "fix: replace JSDoc social preview with editor artwork",
+      "freshnessInflationDays": 3,
+      "commits90d": 10,
+      "realCommits90d": 9,
+      "sparkline": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "sweptBy": [
+        "test: replace it() with test()"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "coffee-timer",
+      "url": "https://github.com/laststance/coffee-timer",
+      "description": "Simple timer PWA",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-09-21T00:03:14Z",
+      "pushedDaysAgo": -4,
+      "lastRealCommitAt": "2026-09-05T09:13:11Z",
+      "lastRealCommitDaysAgo": 11,
+      "lastRealCommitHeadline": "Merge pull request #40 from laststance/codex/update-dependencies-exce…",
+      "freshnessInflationDays": 15,
+      "commits90d": 16,
+      "realCommits90d": 13,
+      "sparkline": [
+        2,
+        4,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 1,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 4,
+        "external": 0,
+        "draft": 4,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "Engage",
+      "url": "https://github.com/laststance/Engage",
+      "description": null,
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-09-09T11:19:41Z",
+      "pushedDaysAgo": 7,
+      "lastRealCommitAt": "2026-09-05T14:44:00Z",
+      "lastRealCommitDaysAgo": 11,
+      "lastRealCommitHeadline": "Merge pull request #88 from laststance/codex/release-ios-1.0.10",
+      "freshnessInflationDays": 4,
+      "commits90d": 45,
+      "realCommits90d": 44,
+      "sparkline": [
+        0,
+        2,
+        0,
+        0,
+        15,
+        0,
+        1,
+        2,
+        0,
+        3,
+        0,
+        21,
+        0
+      ],
+      "sweptBy": [
+        "test: replace it() with test()"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 3,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "v1.0.10",
+        "daysAgo": 11
+      }
+    },
+    {
+      "name": "morning-stack",
+      "url": "https://github.com/laststance/morning-stack",
+      "description": "Bloomberg-inspired morning tech dashboard — React, Next.js, Tailwind",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-09-06T02:02:36Z",
+      "pushedDaysAgo": 11,
+      "lastRealCommitAt": "2026-09-05T09:50:51Z",
+      "lastRealCommitDaysAgo": 11,
+      "lastRealCommitHeadline": "Merge pull request #27 from laststance/codex/fix-badge-readability",
+      "freshnessInflationDays": 0,
+      "commits90d": 49,
+      "realCommits90d": 47,
+      "sparkline": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        14,
+        14,
+        0
+      ],
+      "sweptBy": [
+        "chore: enable CodeRabbit early access and assertive profile"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 8,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "gitbox",
+      "url": "https://github.com/laststance/gitbox",
+      "description": "A web application for managing GitHub repositories in Kanban board format",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 5,
+      "pushedAt": "2026-09-09T11:21:45Z",
+      "pushedDaysAgo": 7,
+      "lastRealCommitAt": "2026-09-02T00:34:06Z",
+      "lastRealCommitDaysAgo": 15,
+      "lastRealCommitHeadline": "Merge pull request #209 from laststance/feat/browser-security-eslint-…",
+      "freshnessInflationDays": 8,
+      "commits90d": 28,
+      "realCommits90d": 23,
+      "sparkline": [
+        0,
+        1,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        6,
+        4,
+        2,
+        0,
+        0
+      ],
+      "sweptBy": [
+        "test: replace it() with test()",
+        "chore: enable CodeRabbit early access and assertive profile"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 14,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "2026.9.9",
+        "daysAgo": 7
+      }
+    },
+    {
+      "name": "sourceburg",
+      "url": "https://github.com/laststance/sourceburg",
+      "description": "Verifiable technical journalism: broadsheet news articles generated from a machine-checked fact-set of an OSS repository's git history.",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-09-09T11:20:04Z",
+      "pushedDaysAgo": 7,
+      "lastRealCommitAt": "2026-09-01T11:07:23Z",
+      "lastRealCommitDaysAgo": 15,
+      "lastRealCommitHeadline": "Give the reading menu light dismiss, with a native popover",
+      "freshnessInflationDays": 8,
+      "commits90d": 38,
+      "realCommits90d": 37,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        37,
+        0,
+        0
+      ],
+      "sweptBy": [
+        "test: replace it() with test()"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "re-render",
+      "url": "https://github.com/laststance/re-render",
+      "description": null,
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-09-01T07:14:18Z",
+      "pushedDaysAgo": 15,
+      "lastRealCommitAt": "2026-09-01T07:14:15Z",
+      "lastRealCommitDaysAgo": 15,
+      "lastRealCommitHeadline": "feat: integrate code-inspector-plugin for enhanced code analysis",
+      "freshnessInflationDays": 0,
+      "commits90d": 5,
+      "realCommits90d": 5,
+      "sparkline": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "geek-infiltration",
+      "url": "https://github.com/laststance/geek-infiltration",
+      "description": null,
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 1,
+      "pushedAt": "2026-09-09T11:19:08Z",
+      "pushedDaysAgo": 7,
+      "lastRealCommitAt": "2026-09-01T00:14:44Z",
+      "lastRealCommitDaysAgo": 16,
+      "lastRealCommitHeadline": "Merge pull request #1298 from laststance/codex/pin-timeline-toolbar",
+      "freshnessInflationDays": 9,
+      "commits90d": 130,
+      "realCommits90d": 89,
+      "sparkline": [
+        15,
+        0,
+        0,
+        0,
+        26,
+        16,
+        5,
+        8,
+        12,
+        4,
+        3,
+        0,
+        0
+      ],
+      "sweptBy": [
+        "test: replace it() with test()",
+        "chore: enable CodeRabbit early access and assertive profile"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "utils",
+      "url": "https://github.com/laststance/utils",
+      "description": "Storing useful code fragments from OSS library.",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [
+        "react",
+        "node",
+        "javascript",
+        "typescript"
+      ],
+      "stars": 6,
+      "pushedAt": "2026-09-09T11:20:06Z",
+      "pushedDaysAgo": 7,
+      "lastRealCommitAt": "2026-08-27T05:14:27Z",
+      "lastRealCommitDaysAgo": 21,
+      "lastRealCommitHeadline": "chore: update .gitignore to include .serena",
+      "freshnessInflationDays": 14,
+      "commits90d": 2,
+      "realCommits90d": 1,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [
+        "test: replace it() with test()"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 30,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "create-react-app-vite",
+      "url": "https://github.com/laststance/create-react-app-vite",
+      "description": "Create React App Vite ⚛️",
+      "isPrivate": false,
+      "language": "JavaScript",
+      "topics": [
+        "vite",
+        "react",
+        "typescirpt",
+        "tailwindcss",
+        "react-testing-library",
+        "msw"
+      ],
+      "stars": 162,
+      "pushedAt": "2026-09-22T12:34:10Z",
+      "pushedDaysAgo": -6,
+      "lastRealCommitAt": "2026-08-26T01:28:26Z",
+      "lastRealCommitDaysAgo": 22,
+      "lastRealCommitHeadline": "Remove Malware Safe Chain CI workflow (#1657)",
+      "freshnessInflationDays": 28,
+      "commits90d": 156,
+      "realCommits90d": 1,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 2,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "v0.4.0",
+        "daysAgo": 1232
+      }
+    },
+    {
+      "name": "tailwindcss-canonical-classes-monrepo",
+      "url": "https://github.com/laststance/tailwindcss-canonical-classes-monrepo",
+      "description": null,
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 12,
+      "pushedAt": "2026-09-18T00:30:47Z",
+      "pushedDaysAgo": -1,
+      "lastRealCommitAt": "2026-08-20T13:57:21Z",
+      "lastRealCommitDaysAgo": 27,
+      "lastRealCommitHeadline": "release cli@0.1.2",
+      "freshnessInflationDays": 28,
+      "commits90d": 13,
+      "realCommits90d": 7,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [
+        "test: replace it() with test()"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 1,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "prettier-plugin@0.1.6",
+        "daysAgo": -1
+      }
+    },
+    {
+      "name": "vscode-debug-mcp",
+      "url": "https://github.com/laststance/vscode-debug-mcp",
+      "description": "Let AI agents drive the VS Code debugger — VS Code extension (HTTP bridge) + MCP server",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-07-31T10:05:35Z",
+      "pushedDaysAgo": 47,
+      "lastRealCommitAt": "2026-07-31T10:05:03Z",
+      "lastRealCommitDaysAgo": 47,
+      "lastRealCommitHeadline": "fix: keep DAP requests pointed at the live js-debug session",
+      "freshnessInflationDays": 0,
+      "commits90d": 12,
+      "realCommits90d": 8,
+      "sparkline": [
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "Entrance",
+      "url": "https://github.com/laststance/Entrance",
+      "description": null,
+      "isPrivate": false,
+      "language": "HTML",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-09-21T10:42:25Z",
+      "pushedDaysAgo": -5,
+      "lastRealCommitAt": "2026-07-20T03:11:16Z",
+      "lastRealCommitDaysAgo": 59,
+      "lastRealCommitHeadline": "feat(redebug): auto coverage harvest on replay open (P5b)",
+      "freshnessInflationDays": 64,
+      "commits90d": 50,
+      "realCommits90d": 48,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        48,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [
+        "test: replace it() with test()"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "next-play",
+      "url": "https://github.com/laststance/next-play",
+      "description": null,
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-09-09T11:19:17Z",
+      "pushedDaysAgo": 7,
+      "lastRealCommitAt": "2026-07-11T02:26:32Z",
+      "lastRealCommitDaysAgo": 68,
+      "lastRealCommitHeadline": "chore: update package.json and pnpm-lock.yaml for dependency management",
+      "freshnessInflationDays": 61,
+      "commits90d": 4,
+      "realCommits90d": 3,
+      "sparkline": [
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [
+        "test: replace it() with test()"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 62,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "lcn-registry",
+      "url": "https://github.com/laststance/lcn-registry",
+      "description": null,
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-09-23T19:48:12Z",
+      "pushedDaysAgo": -7,
+      "lastRealCommitAt": "2026-07-04T08:10:38Z",
+      "lastRealCommitDaysAgo": 74,
+      "lastRealCommitHeadline": "chore: rename registry to lcn-registry",
+      "freshnessInflationDays": 81,
+      "commits90d": 8,
+      "realCommits90d": 1,
+      "sparkline": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [
+        "test: replace it() with test()"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 1,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 1,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "lain",
+      "url": "https://github.com/laststance/lain",
+      "description": "Raindrop.io desktop client for macOS",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-09-22T16:45:35Z",
+      "pushedDaysAgo": -6,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 23,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [
+        "test: replace it() with test()",
+        "chore: enable CodeRabbit early access and assertive profile"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 2,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "v0.1.0",
+        "daysAgo": -6
+      }
+    },
+    {
+      "name": "lain-web",
+      "url": "https://github.com/laststance/lain-web",
+      "description": "Landing page for Lain, the macOS-native Raindrop.io desktop client",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-09-22T16:04:14Z",
+      "pushedDaysAgo": -6,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 2,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "vite-rtk-query",
+      "url": "https://github.com/laststance/vite-rtk-query",
+      "description": "Vite template for React + TypeScript + Redux-Toolkit / RTK Query.",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [
+        "redux-toolkit",
+        "vite",
+        "rtk-query",
+        "msw",
+        "react"
+      ],
+      "stars": 152,
+      "pushedAt": "2026-09-22T10:34:44Z",
+      "pushedDaysAgo": -6,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 197,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 2,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "redux-storage-middleware",
+      "url": "https://github.com/laststance/redux-storage-middleware",
+      "description": "SSR-safe Redux middleware for LocalStorage persistence with hydration control",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [
+        "redux",
+        "redux-toolkit"
+      ],
+      "stars": 0,
+      "pushedAt": "2026-09-09T11:20:02Z",
+      "pushedDaysAgo": 7,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 1,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [
+        "test: replace it() with test()"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "v0.3.2",
+        "daysAgo": 163
+      }
+    },
+    {
+      "name": "next-hydration-silencer",
+      "url": "https://github.com/laststance/next-hydration-silencer",
+      "description": "Silence known React/Next.js hydration mismatch console noise from Next instrumentation-client.",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-09-09T11:19:54Z",
+      "pushedDaysAgo": 7,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 1,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [
+        "test: replace it() with test()"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "mac-mcp-server",
+      "url": "https://github.com/laststance/mac-mcp-server",
+      "description": "MacOS MCP Server",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [
+        "macos",
+        "mcp-server"
+      ],
+      "stars": 1,
+      "pushedAt": "2026-09-09T11:19:52Z",
+      "pushedDaysAgo": 7,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 1,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [
+        "test: replace it() with test()"
+      ],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "v0.1.3",
+        "daysAgo": 89
+      }
+    },
+    {
+      "name": "prettier-husky-lint-staged-installer",
+      "url": "https://github.com/laststance/prettier-husky-lint-staged-installer",
+      "description": "Setup lint-staged + husky for prettier less than 1 min",
+      "isPrivate": false,
+      "language": "JavaScript",
+      "topics": [
+        "husky",
+        "lint-staged",
+        "prettier",
+        "npm-package"
+      ],
+      "stars": 3,
+      "pushedAt": "2026-09-08T17:31:41Z",
+      "pushedDaysAgo": 8,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 2,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 1,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "v1.4.1",
+        "daysAgo": 169
+      }
+    },
+    {
+      "name": "react-typescript-todomvc-2022",
+      "url": "https://github.com/laststance/react-typescript-todomvc-2022",
+      "description": "React TypeScript TodoMVC 2022",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [
+        "typescript",
+        "react",
+        "todo",
+        "react-testing-library",
+        "example"
+      ],
+      "stars": 540,
+      "pushedAt": "2026-06-23T21:46:45Z",
+      "pushedDaysAgo": 85,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 2,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 1,
+        "external": 1,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "1.0.0",
+        "daysAgo": 1544
+      }
+    },
+    {
+      "name": "do-i-need-an-umbrella",
+      "url": "https://github.com/laststance/do-i-need-an-umbrella",
+      "description": null,
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 1,
+      "pushedAt": "2026-05-09T15:56:05Z",
+      "pushedDaysAgo": 130,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 1,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "electron-mcp-server",
+      "url": "https://github.com/laststance/electron-mcp-server",
+      "description": null,
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 23,
+      "pushedAt": "2026-05-07T11:12:36Z",
+      "pushedDaysAgo": 132,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "v2.0.1",
+        "daysAgo": 137
+      }
+    },
+    {
+      "name": "inkdrop-prettier-plugin",
+      "url": "https://github.com/laststance/inkdrop-prettier-plugin",
+      "description": "Format Markdown notes in Inkdrop with Prettier v3 — keyboard shortcut, format-on-save, configurable via Inkdrop Settings UI",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [
+        "formatter",
+        "inkdrop",
+        "ipm",
+        "markdown",
+        "plugin",
+        "prettier"
+      ],
+      "stars": 0,
+      "pushedAt": "2026-05-07T04:03:21Z",
+      "pushedDaysAgo": 133,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "git-gpt-commit",
+      "url": "https://github.com/laststance/git-gpt-commit",
+      "description": "An AI-powered Git extension that generates commit messages using OpenAI's model.",
+      "isPrivate": false,
+      "language": "JavaScript",
+      "topics": [
+        "git",
+        "npm-package",
+        "openai-api",
+        "command-line",
+        "git-extension"
+      ],
+      "stars": 36,
+      "pushedAt": "2026-05-07T04:03:17Z",
+      "pushedDaysAgo": 133,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 10,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "v0.11.0",
+        "daysAgo": 174
+      }
+    },
+    {
+      "name": "claude-plugin-dashboard",
+      "url": "https://github.com/laststance/claude-plugin-dashboard",
+      "description": "Claude Plugin Dashboard CLI",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 7,
+      "pushedAt": "2026-05-07T04:03:01Z",
+      "pushedDaysAgo": 133,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 3,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "v0.3.2",
+        "daysAgo": 169
+      }
+    },
+    {
+      "name": "chakrawind",
+      "url": "https://github.com/laststance/chakrawind",
+      "description": null,
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-05-07T04:03:00Z",
+      "pushedDaysAgo": 133,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 6,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "awake",
+      "url": "https://github.com/laststance/awake",
+      "description": "Type-only TypeScript package that makes built-in JavaScript APIs type-aware. Zero runtime cost.",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-05-07T04:02:58Z",
+      "pushedDaysAgo": 133,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "use-get",
+      "url": "https://github.com/laststance/use-get",
+      "description": "React 19 use() + axios hooks with no long-lived cache. useGET / usePOST / usePUT / usePATCH / useDELETE.",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [
+        "axios",
+        "hooks",
+        "no-cache",
+        "react",
+        "react-19",
+        "suspense"
+      ],
+      "stars": 0,
+      "pushedAt": "2026-04-23T12:19:01Z",
+      "pushedDaysAgo": 146,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "react-lightbox",
+      "url": "https://github.com/laststance/react-lightbox",
+      "description": "A responsive lightbox component for React with keyboard navigation and accessibility support. Distributed via shadcn/ui registry.",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 4,
+      "pushedAt": "2026-04-22T00:38:00Z",
+      "pushedDaysAgo": 148,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "npm-publish-tool",
+      "url": "https://github.com/laststance/npm-publish-tool",
+      "description": "Setup pre configured release-it and Github Actions release.yml",
+      "isPrivate": false,
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-04-22T00:37:07Z",
+      "pushedDaysAgo": 148,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 5,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "v2.1.0",
+        "daysAgo": 174
+      }
+    },
+    {
+      "name": "next-msw-integration",
+      "url": "https://github.com/laststance/next-msw-integration",
+      "description": "Next.js 16 × MSW Integration Demo - Mock Service Worker setup for browser and server environments",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 8,
+      "pushedAt": "2026-04-22T00:36:57Z",
+      "pushedDaysAgo": 148,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 1,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "tomvalid",
+      "url": "https://github.com/laststance/tomvalid",
+      "description": "Human-readable TOML validation CLI powered by Node.js and @iarna/toml.",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-04-07T03:34:27Z",
+      "pushedDaysAgo": 163,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "initial-commit",
+      "url": "https://github.com/laststance/initial-commit",
+      "description": "Chrome extension that adds an Initial Commit button to GitHub repository pages",
+      "isPrivate": false,
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-03-22T23:47:35Z",
+      "pushedDaysAgo": 178,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "npm-trend-clone",
+      "url": "https://github.com/laststance/npm-trend-clone",
+      "description": "npm-trend-clone",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-03-17T17:31:41Z",
+      "pushedDaysAgo": 183,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 2,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "complete",
+      "url": "https://github.com/laststance/complete",
+      "description": "macOS system-wide spell autocomplete triggered by global hotkey",
+      "isPrivate": false,
+      "language": "Swift",
+      "topics": [],
+      "stars": 4,
+      "pushedAt": "2026-02-07T11:41:56Z",
+      "pushedDaysAgo": 221,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "v0.1.3",
+        "daysAgo": 277
+      }
+    },
+    {
+      "name": "create-web-site",
+      "url": "https://github.com/laststance/create-web-site",
+      "description": "Scaffold a minimal HTML/CSS/JS project with Node.js development server",
+      "isPrivate": false,
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2026-02-06T04:05:30Z",
+      "pushedDaysAgo": 223,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": {
+        "tag": "1.1.0",
+        "daysAgo": 223
+      }
+    },
+    {
+      "name": "mui-storybook",
+      "url": "https://github.com/laststance/mui-storybook",
+      "description": "Storybook for MUI v7 default components.",
+      "isPrivate": false,
+      "language": "TypeScript",
+      "topics": [
+        "mui",
+        "storybook"
+      ],
+      "stars": 7,
+      "pushedAt": "2025-12-13T16:51:50Z",
+      "pushedDaysAgo": 277,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "bookmark-xp-explorer",
+      "url": "https://github.com/laststance/bookmark-xp-explorer",
+      "description": null,
+      "isPrivate": false,
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2025-12-10T23:13:48Z",
+      "pushedDaysAgo": 280,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "swagger-node-codegen",
+      "url": "https://github.com/laststance/swagger-node-codegen",
+      "description": null,
+      "isPrivate": false,
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "pushedAt": "2025-12-10T02:31:26Z",
+      "pushedDaysAgo": 281,
+      "lastRealCommitAt": null,
+      "lastRealCommitDaysAgo": null,
+      "lastRealCommitHeadline": null,
+      "freshnessInflationDays": null,
+      "commits90d": 0,
+      "realCommits90d": 0,
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sweptBy": [],
+      "ci": {
+        "state": "unknown",
+        "total": 0,
+        "failing": [],
+        "stuck": [],
+        "automationFailing": [],
+        "reconstructed": false
+      },
+      "issues": {
+        "open": 0,
+        "external": 0,
+        "unanswered": 0,
+        "oldestDays": null,
+        "oldest": null,
+        "reconstructed": false
+      },
+      "prs": {
+        "open": 0,
+        "external": 0,
+        "draft": 0,
+        "reconstructed": false
+      },
+      "latestRelease": null
+    }
+  ]
+}
