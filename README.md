@@ -2,6 +2,8 @@
 
 Laststance's "needs attention" triage board for the org's repositories.
 
+**Live site:** https://vigil-three-coral.vercel.app (the `pnpm build:public` build, public repos only)
+
 GitHub's own signals lie about neglect: `pushed_at` moves every time a bot merges a dependency
 bump, so a repo can look freshly maintained for months after the last real human commit. Vigil
 reads through that noise — four lanes (build red, someone waiting, automation broken, CI blind)
